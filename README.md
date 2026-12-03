@@ -57,12 +57,23 @@ Farewell B-Side `j-fin` — 2227 entities / 3759 components:
 | muffinHacks, persistence off | 57.3 ms | 90.8 ms | 21.8 ms | 24.9 ms | 297 MB |
 | muffinHacks, pre-warm off | 43.1 ms | 67.2 ms | 56.5 ms | 121.1 ms | 308 MB |
 
-Glyph `fall-15` — 627 entities:
+Glyph `fall-15` — 630 entities / 1474 components:
 
 | config | save median | load median | heap after GC |
 |---|---|---|---|
 | SRT | 43.3 ms | 4.1 ms | 261 MB |
 | muffinHacks | 38.3 ms | 10.0 ms | 316 MB |
+
+Super-heavy collaboration maps (same mod sets on both sides, 15 cycles):
+
+| room (runtime entities/components) | SRT save/load | muffin save/load | SRT heap | muffin heap |
+|---|---|---|---|---|
+| Strawberry Jam `ZZ-HeartSide/a1_18-Xplosives` (3565/10252) | 119.0 / 30.1 ms | 60.7 / 48.8 ms | 998 MB | 1168 MB |
+| Canvas Contest `youzi_Grave_in_Spring/a_1` (3302/10842) | 97.0 / 13.4 ms | 47.9 / 39.6 ms | 580 MB | 996 MB |
+
+SRT on the Strawberry Jam room: save clone 98 ms, load = unload 12.7 + clone-back 4.0 + actions 11.2 ms; muffin: save clone 51-58 ms, load = unload 17 + pre-warmed clone 7 + fixups 24 ms (its own log).
+
+Crossover Collab could not be installed in time (its dependency tree did not resolve completely), so it is not part of the table.
 
 Per-call allocation: SRT ~19 MB/save and ~2.8 MB/load; muffinHacks ~32 MB/save and ~6 MB/load.
 
