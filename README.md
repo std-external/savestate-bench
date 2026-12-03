@@ -84,3 +84,4 @@ SRT segment medians on `j-fin`: save clone 56 ms; load = unload 3.3 + clone-back
 - Absolute numbers are Rosetta/macOS specific; the ratios matter more than the absolute values.
 - SRT is driven through its TAS path so both sides measure the same thing (synchronous restore without freeze/wipe); muffinHacks has no TAS path, so its real `DoSave`/`DoLoad` are used and the post-load freeze is released outside the timed region.
 - The benchmark harness itself lives in the same process and adds a small constant overhead to both sides.
+- Heap is sampled after two forced full GCs at the end of a run. Repeated Canvas Contest runs measured 584 MB and 996 MB for the same muffinHacks configuration, because a background pre-warm/pre-clone graph may or may not still be alive at that moment; treat heap figures as approximate (+-400 MB on the heaviest maps). The timing samples are not affected by this.
