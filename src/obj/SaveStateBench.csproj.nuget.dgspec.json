@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/microblock/orange/workspace/savestate-bench/src/SaveStateBench.csproj": {}
+  },
+  "projects": {
+    "/Users/microblock/orange/workspace/savestate-bench/src/SaveStateBench.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/microblock/orange/workspace/savestate-bench/src/SaveStateBench.csproj",
+        "projectName": "SaveStateBench",
+        "projectPath": "/Users/microblock/orange/workspace/savestate-bench/src/SaveStateBench.csproj",
+        "packagesPath": "/Users/microblock/.nuget/packages/",
+        "outputPath": "/Users/microblock/orange/workspace/savestate-bench/src/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/microblock/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/microblock/.dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

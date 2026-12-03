@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "B+/2sKJhI9k=",
+  "success": true,
+  "projectFilePath": "/Users/microblock/orange/workspace/savestate-bench/src/SaveStateBench.csproj",
+  "expectedPackageFiles": [
+    "/Users/microblock/.nuget/packages/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "/Users/microblock/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
